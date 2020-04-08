@@ -2,6 +2,8 @@
 
  Make epubsplit.py executable and in PATH. Then the following zsh function can split your epubs automagically!
 
+zsh script contributed by [NightMachinary](https://github.com/NightMachinary)
+
  ```
  # Adapted from my scripts at https://github.com/NightMachinary/.shells/blob/master/scripts/zsh/auto-load/others/ebooks.zsh
  epubsplit () {
